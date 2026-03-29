@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fdf8f3" />
+    <meta
+      name="description"
+      content="Steny Bake — freshly baked cakes, cupcakes, brownies, and bread. Homemade with love."
+    />
+    <title>Steny Bake | Freshly Baked Happiness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Sticky navigation -->
+    <header class="site-header" id="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a href="#hero" class="nav__logo">Steny Bake</a>
+        <button
+          type="button"
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Open menu"
+        >
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#hero" class="nav__link">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#products" class="nav__link">Products</a></li>
+          <li><a href="#offers" class="nav__link">Offers</a></li>
+          <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 1. Hero -->
+      <section class="hero" id="hero">
+        <div class="hero__bg" role="img" aria-label="Chocolate brownies"></div>
+        <div class="hero__overlay"></div>
+        <div class="hero__content container">
+          <p class="hero__eyebrow">Artisan bakery</p>
+          <h1 class="hero__title">Freshly Baked Happiness Every Day</h1>
+          <p class="hero__subtitle">
+            From morning croissants to celebration cakes, we bake in small batches with real butter,
+            farm eggs, and the finest ingredients—so every bite tastes like home.
+          </p>
+          <a href="#contact" class="btn btn--primary hero__cta">Order Now</a>
+        </div>
+      </section>
+
+      <!-- 2. About -->
+      <section class="section about" id="about">
+        <div class="container about__grid">
+          <div class="about__text">
+            <h2 class="section__title">Our Story</h2>
+            <p class="section__lead">
+              Steny Bake began in a tiny kitchen with one mixer and a big dream: to share the joy
+              of honest, homemade baking with our neighborhood.
+            </p>
+            <p>
+              We still mix our batters by hand, proof our dough overnight, and never cut corners on
+              quality. Every recipe uses fresh, thoughtfully sourced ingredients—because you can
+              taste the difference when something is made with care.
+            </p>
+            <ul class="about__highlights">
+              <li>Homemade recipes, baked daily</li>
+              <li>Premium ingredients, no artificial shortcuts</li>
+              <li>Small batches for peak freshness</li>
+            </ul>
+          </div>
+          <div class="about__visual">
+            <div class="about__card">
+              <img
+                src="https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=600&q=80"
+                alt="Stack of chocolate brownies"
+                width="600"
+                height="400"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Products -->
+      <section class="section products" id="products">
+        <div class="container">
+          <h2 class="section__title section__title--center">Our Favorites</h2>
+          <p class="section__lead section__lead--center">
+            Treat yourself—or someone you love—to something warm from the oven.
+          </p>
+          <div class="products__grid">
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80"
+                  alt="Chocolate celebration cake"
+                  width="500"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__name">Cakes</h3>
+                <p class="product-card__desc">Layer cakes &amp; custom orders</p>
+                <p class="product-card__price">From ₹2,299</p>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1614708262199-7fe44729e391?w=500&q=80"
+                  alt="Colorful cupcakes with frosting"
+                  width="500"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__name">Cupcakes</h3>
+                <p class="product-card__desc">Classic &amp; seasonal flavors</p>
+                <p class="product-card__price">₹350 each · ₹1,799 / half-dozen</p>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=500&q=80"
+                  alt="Fudgy chocolate brownies"
+                  width="500"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__name">Brownies</h3>
+                <p class="product-card__desc">Fudgy, nutty, or classic dark chocolate</p>
+                <p class="product-card__price">₹350 each · ₹1,499 / box of 6</p>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1509440159591-2ee7e3f9ff8e?w=500&q=80"
+                  alt="Fresh artisan bread loaves"
+                  width="500"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__name">Bread</h3>
+                <p class="product-card__desc">Sourdough, brioche &amp; more</p>
+                <p class="product-card__price">From ₹499</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Special offers -->
+      <section class="section offers" id="offers">
+        <div class="container">
+          <h2 class="section__title section__title--center">This Week’s Treats</h2>
+          <p class="section__lead section__lead--center">
+            Save a little sweetness—available in-store and for pickup.
+          </p>
+          <div class="offers__grid">
+            <div class="offer-card">
+              <span class="offer-card__badge">15% off</span>
+              <h3 class="offer-card__title">Tuesday Bread Bundle</h3>
+              <p class="offer-card__text">
+                Any two loaves of artisan bread—sourdough, olive, or seeded—every Tuesday.
+              </p>
+            </div>
+            <div class="offer-card offer-card--featured">
+              <span class="offer-card__badge">Combo</span>
+              <h3 class="offer-card__title">Coffee &amp; Pastry</h3>
+              <p class="offer-card__text">
+                House coffee or tea plus your choice of croissant, muffin, or scone for just ₹649.
+              </p>
+            </div>
+            <div class="offer-card">
+              <span class="offer-card__badge">Weekend</span>
+              <h3 class="offer-card__title">Celebration Box</h3>
+              <p class="offer-card__text">
+                Half-dozen cupcakes + 6 brownies—perfect for parties. ₹2,899 (save ₹600).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Testimonials -->
+      <section class="section testimonials" id="testimonials">
+        <div class="container">
+          <h2 class="section__title section__title--center">What Our Guests Say</h2>
+          <div class="testimonials__grid">
+            <blockquote class="testimonial-card">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote">
+                “The birthday cake was stunning and tasted even better than it looked. Our whole
+                family is hooked.”
+              </p>
+              <footer class="testimonial-card__footer">
+                <cite class="testimonial-card__name">— yashwanth</cite>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial-card">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote">
+                “Best sourdough in town. I stop by every Saturday—the smell alone is worth the trip.”
+              </p>
+              <footer class="testimonial-card__footer">
+                <cite class="testimonial-card__name">— Apsara</cite>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial-card">
+              <div class="testimonial-card__stars" aria-label="4 out of 5 stars">★★★★☆</div>
+              <p class="testimonial-card__quote">
+                “Brownies are perfectly fudgy. Staff is warm and remembers my usual order.”
+              </p>
+              <footer class="testimonial-card__footer">
+                <cite class="testimonial-card__name">— divya</cite>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial-card">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote">
+                “Ordered cupcakes for the office—they disappeared in minutes. Will definitely order
+                again.”
+              </p>
+              <footer class="testimonial-card__footer">
+                <cite class="testimonial-card__name">— maha</cite>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact -->
+      <section class="section contact" id="contact">
+        <div class="container contact__grid">
+          <div class="contact__info">
+            <h2 class="section__title">Visit &amp; Order</h2>
+            <p class="section__lead">
+              Questions or custom orders? We’d love to hear from you.
+            </p>
+            <ul class="contact__list">
+              <li>
+                <span class="contact__label">Phone / WhatsApp</span>
+                <a href="https://wa.me/919626374509" target="_blank" rel="noopener noreferrer"
+                  >+91 96263 74509</a
+                >
+              </li>
+              <li>
+                <span class="contact__label">Email</span>
+                <a href="mailto:hello@stenybake.com">hello@stenybake.com</a>
+              </li>
+              <li>
+                <span class="contact__label">Location</span>
+                <span class="contact__value"
+                  ><a
+                    href="https://www.google.com/maps/search/?api=1&amp;query=Kadiyapatti"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Kadiyapatti</a
+                  ></span
+                >
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <p class="contact-form__hint">
+              When you submit, your order is saved and WhatsApp opens to <strong>9626374509</strong> with
+              the details already in the message—tap <strong>Send</strong> in WhatsApp to deliver it to us.
+            </p>
+            <div class="contact-form__row">
+              <label class="contact-form__label" for="name">Name</label>
+              <input
+                class="contact-form__input"
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                placeholder="Your name"
+              />
+            </div>
+            <div class="contact-form__row">
+              <label class="contact-form__label" for="email">Email</label>
+              <input
+                class="contact-form__input"
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                placeholder="you@example.com"
+              />
+            </div>
+            <div class="contact-form__row">
+              <label class="contact-form__label" for="phone">Your WhatsApp / phone</label>
+              <input
+                class="contact-form__input"
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                placeholder="So we can reach you (optional)"
+              />
+            </div>
+            <div class="contact-form__row">
+              <label class="contact-form__label" for="items">What to order</label>
+              <textarea
+                class="contact-form__input contact-form__textarea contact-form__textarea--short"
+                id="items"
+                name="items"
+                rows="2"
+                placeholder="e.g. 1 chocolate cake, half-dozen brownies…"
+              ></textarea>
+            </div>
+            <div class="contact-form__row">
+              <label class="contact-form__label" for="message">Pickup / delivery &amp; notes</label>
+              <textarea
+                class="contact-form__input contact-form__textarea"
+                id="message"
+                name="message"
+                rows="4"
+                required
+                placeholder="When and where? Allergies? Message for the baker…"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary contact-form__submit">
+              Save order &amp; open WhatsApp
+            </button>
+            <p class="contact-form__feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <span class="site-footer__logo">Steny Bake</span>
+          <p class="site-footer__tagline">Baked fresh. Served with heart.</p>
+        </div>
+        <div class="site-footer__hours">
+          <h3 class="site-footer__heading">Opening hours</h3>
+          <ul class="site-footer__list">
+            <li>Mon–Fri: 7:00 AM – 7:00 PM</li>
+            <li>Sat–Sun: 8:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+        <div class="site-footer__social">
+          <h3 class="site-footer__heading">Follow us</h3>
+          <ul class="social-links">
+            <li>
+              <a href="https://instagram.com" class="social-links__a" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </li>
+            <li>
+              <a href="https://facebook.com" class="social-links__a" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </li>
+            <li>
+              <a href="https://pinterest.com" class="social-links__a" target="_blank" rel="noopener noreferrer">Pinterest</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <div class="container">
+          <p class="site-footer__copy">&copy; <span id="year"></span> Steny Bake. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

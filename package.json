@@ -1,0 +1,15 @@
+{
+  "name": "steny-bake",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Steny Bake landing page + order API (WhatsApp)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
